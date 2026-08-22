@@ -1,0 +1,560 @@
+@use "../../../styles/variables" as *;
+
+.container {
+	padding-bottom: 5rem;
+
+	@media (min-width: $md) {
+		padding-bottom: 8rem;
+	}
+
+	@media (min-width: $xl) {
+		display: flex;
+		padding-bottom: 10rem;
+	}
+
+	.content {
+		width: 100%;
+		margin: 0px auto;
+		padding: 0px 1.6rem;
+		color: var(--ash);
+		padding-top: 8rem;
+
+		@media (min-width: $sm) {
+			padding: 0px 2rem;
+			padding-top: 9rem;
+		}
+
+		@media (min-width: $lg) {
+			padding-top: 10rem;
+			max-width: 70rem;
+		}
+
+		@media (min-width: $xl) {
+			padding-top: 15rem;
+			max-width: 90rem;
+		}
+
+		//-----------------------------------------
+		// GLOBAL STYLES
+		//-----------------------------------------
+		h1 {
+			font-size: 2.6rem;
+			font-family: sf-pro-bold;
+			font-weight: 500;
+
+			@media (min-width: $sm) {
+				font-size: 3.2rem;
+			}
+
+			@media (min-width: $md) {
+				font-size: 4rem;
+			}
+		}
+
+		h2 {
+			font-family: sf-pro-bold;
+			font-weight: 500;
+			font-size: 2.2rem;
+			border-bottom: 1px solid var(--ash);
+			padding-bottom: 1.5rem;
+			text-transform: uppercase;
+
+			@media (min-width: $md) {
+				font-size: 3rem;
+				padding-bottom: 2rem;
+			}
+		}
+
+		p {
+			line-height: 1.5;
+			font-family: sf-pro-regular;
+			font-size: 1.4rem;
+
+			@media (min-width: $sm) {
+				font-size: 1.6rem;
+			}
+
+			@media (min-width: $lg) {
+				font-size: 1.8rem;
+			}
+		}
+
+		ul {
+			padding-left: 1.5rem;
+
+			li {
+				line-height: 1.5;
+				margin-bottom: 1rem;
+				font-family: sf-pro-regular;
+				font-size: 1.4rem;
+
+				@media (min-width: $sm) {
+					font-size: 1.6rem;
+				}
+
+				@media (min-width: $lg) {
+					font-size: 1.8rem;
+				}
+			}
+		}
+		//-----------------------------------------
+		//-----------------------------------------
+		//-----------------------------------------
+		.title {
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-end;
+			margin-bottom: 2.4rem;
+			gap: 1.6rem;
+
+			@media (min-width: $md) {
+				margin-bottom: 4rem;
+			}
+
+			.btnClose {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				background-color: var(--ash);
+				border: 0px;
+				height: 36px;
+				border-radius: 3rem;
+				font-size: 1.2rem;
+				text-transform: uppercase;
+				width: 90px;
+				clip-path: inset(0em 0em 0em 5.4rem round 999px);
+				transition: clip-path 300ms ease-in-out;
+				cursor: pointer;
+				padding-left: 1rem;
+				z-index: 2000;
+				flex-shrink: 0;
+				position: relative;
+
+				@media (min-width: $md) {
+					height: 40px;
+					font-size: 1.4rem;
+					width: 100px;
+					clip-path: inset(0em 0em 0em 6rem round 999px);
+				}
+
+				span {
+					&:nth-child(1) {
+						width: 3.6rem;
+						height: 3.6rem;
+						border-radius: 50%;
+						background-color: var(--white);
+						position: absolute;
+						left: calc(100% - 36px);
+						transition: left 300ms ease-in-out, transform 300ms ease-in-out;
+						display: flex;
+						align-items: center;
+						justify-content: center;
+
+						@media (min-width: $md) {
+							width: 4rem;
+							height: 4rem;
+							left: calc(100% - 40px);
+						}
+
+						strong {
+							transition: opacity 300ms ease-in-out;
+							color: var(--black);
+						}
+					}
+
+					&:nth-child(2) {
+						color: var(--white);
+					}
+				}
+
+				&:hover {
+					clip-path: inset(0em 0em 0em 0rem round 999px);
+
+					span {
+						&:nth-child(1) {
+							left: 0px;
+							transform: scale(0.3);
+
+							strong {
+								opacity: 0;
+							}
+						}
+					}
+				}
+			}
+		}
+
+		.media {
+			margin-bottom: 3rem;
+			transform-origin: top left;
+
+			@media (min-width: $md) {
+				margin-bottom: 6rem;
+			}
+
+			.image {
+				background-color: var(--ash);
+				background-position: center;
+				background-size: cover;
+				background-repeat: no-repeat;
+				will-change: transform;
+				height: 56vw;
+
+				@media (min-width: $sm) {
+					height: clamp(220px, 50vw, 360px);
+				}
+
+				@media (min-width: $md) {
+					height: clamp(240px, 45vw, 520px);
+				}
+			}
+		}
+
+		//-----------------------------------------
+		// TWO-COLUMN INFO GRID
+		//-----------------------------------------
+		.infoGrid {
+			display: flex;
+			flex-direction: column;
+			gap: 2.4rem;
+			margin-bottom: 3rem;
+
+			@media (min-width: $md) {
+				gap: 4rem;
+				margin-bottom: 6rem;
+			}
+
+			@media (min-width: $lg) {
+				display: grid;
+				grid-template-columns: 26rem 1fr;
+				gap: 0;
+				align-items: start;
+			}
+
+			@media (min-width: $xl) {
+				grid-template-columns: 30rem 1fr;
+			}
+		}
+
+		// LEFT COLUMN — Specs
+		.leftCol {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 2rem;
+
+			@media (min-width: $md) {
+				display: flex;
+				flex-direction: column;
+				gap: 3.2rem;
+			}
+
+			@media (min-width: $lg) {
+				padding-right: 4rem;
+				border-right: 1px solid rgba(134, 134, 139, 0.3);
+				position: sticky;
+				top: 10rem;
+			}
+		}
+
+		.spec {
+			display: flex;
+			flex-direction: column;
+			gap: 0.6rem;
+
+			@media (min-width: $md) {
+				gap: 0.8rem;
+			}
+		}
+
+		.specLabel {
+			font-family: sf-pro-regular;
+			font-size: 1rem;
+			text-transform: uppercase;
+			letter-spacing: 0.12em;
+			color: var(--ash);
+			opacity: 0.55;
+
+			@media (min-width: $md) {
+				font-size: 1.1rem;
+			}
+		}
+
+		.specList {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+
+			li {
+				font-family: sf-pro-regular;
+				font-size: 1.3rem;
+				line-height: 1.7;
+				color: var(--ash);
+				margin-bottom: 0;
+
+				@media (min-width: $md) {
+					font-size: 1.5rem;
+				}
+			}
+		}
+
+		.specLinks {
+			display: flex;
+			flex-direction: row;
+			gap: 1.6rem;
+			flex-wrap: wrap;
+
+			@media (min-width: $md) {
+				flex-direction: column;
+				gap: 1rem;
+			}
+
+			a {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.5rem;
+				font-family: sf-pro-regular;
+				font-size: 1.3rem;
+				color: var(--ash);
+				text-decoration: none;
+				transition: color 200ms ease-in-out;
+
+				@media (min-width: $md) {
+					font-size: 1.5rem;
+					gap: 0.6rem;
+				}
+
+				&:hover {
+					color: var(--white);
+				}
+
+				svg {
+					width: 1.2rem;
+					height: 1.2rem;
+
+					@media (min-width: $md) {
+						width: 1.4rem;
+						height: 1.4rem;
+					}
+				}
+			}
+		}
+
+		// RIGHT COLUMN — Description
+		.rightCol {
+			border-top: 1px solid rgba(134, 134, 139, 0.2);
+			padding-top: 2.4rem;
+
+			@media (min-width: $md) {
+				border-top: none;
+				padding-top: 0;
+			}
+
+			@media (min-width: $lg) {
+				padding-left: 5rem;
+			}
+
+			.details {
+				p {
+					font-family: sf-pro-regular;
+					font-size: 1.5rem;
+					line-height: 1.75;
+					color: var(--ash);
+					margin-bottom: 1.6rem;
+
+					@media (min-width: $sm) {
+						font-size: 1.6rem;
+						margin-bottom: 2rem;
+					}
+
+					@media (min-width: $lg) {
+						font-size: 1.9rem;
+					}
+
+					strong {
+						color: var(--white);
+						font-family: sf-pro-bold;
+					}
+				}
+
+				a {
+					color: var(--white);
+				}
+			}
+		}
+	}
+}
+
+//-------------------------------------
+// NAVIGATION (DESKTOP)
+//-------------------------------------
+
+.desktopNavigator {
+	position: sticky;
+	top: 50%;
+	transform: translateY(-50%);
+	cursor: pointer;
+	background-color: transparent;
+	width: 8vh;
+	height: 40vh;
+	opacity: 0.5;
+	outline: none;
+	border: 0px;
+	display: none;
+
+	@media (min-width: $xl) {
+		display: block;
+	}
+
+	svg {
+		will-change: transform;
+		transition: transform 200ms ease-in-out;
+	}
+
+	&.btnPrevious {
+		left: 5rem;
+		background-image: rgba(134, 134, 139, 0.5);
+
+		&:hover {
+			opacity: 1;
+
+			svg {
+				transform: translateX(-3px);
+			}
+		}
+	}
+
+	&.btnNext {
+		right: 5rem;
+
+		&:hover {
+			opacity: 1;
+
+			svg {
+				transform: translateX(3px);
+			}
+		}
+	}
+}
+
+//-------------------------------------
+// NAVIGATION (MOBILE)
+//-------------------------------------
+.mobileNavigator {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	margin-top: 4rem;
+	padding: 0 1.6rem;
+
+	@media (min-width: $sm) {
+		margin-top: 6rem;
+		padding: 0;
+	}
+
+	@media (min-width: $md) {
+		margin-top: 10rem;
+	}
+
+	@media (min-width: $xl) {
+		display: none;
+	}
+
+	button {
+		background-color: transparent;
+		border: 0px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		cursor: pointer;
+		padding: 1.6rem;
+		min-height: 5rem;
+
+		@media (min-width: $md) {
+			padding: 2rem;
+		}
+
+		&:hover {
+			svg {
+				stroke: white;
+			}
+		}
+
+		svg {
+			width: 2rem;
+			height: 2rem;
+
+			@media (min-width: $md) {
+				width: auto;
+				height: auto;
+			}
+		}
+	}
+}
+
+//-----------------------------------------------
+// FOR NOT FOUND PROJECT
+//-----------------------------------------------
+.empty {
+	padding: 6rem 1.6rem;
+	max-width: 90rem;
+	color: var(--ash);
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+
+	@media (min-width: $sm) {
+		padding: 10rem 2rem;
+	}
+
+	p {
+		font-family: sf-pro-bold;
+		font-weight: 500;
+		margin-bottom: 3rem;
+		text-align: center;
+		font-size: 1.6rem;
+
+		@media (min-width: $sm) {
+			font-size: 1.8rem;
+			margin-bottom: 4rem;
+		}
+
+		@media (min-width: $md) {
+			font-size: 2.4rem;
+		}
+
+		@media (min-width: $lg) {
+			font-size: 4rem;
+		}
+	}
+
+	span {
+		color: var(--white);
+	}
+
+	a {
+		border: 1px solid var(--ash);
+		font-size: 1.4rem;
+		color: var(--ash);
+		text-decoration: none;
+		padding: 7px 24px;
+
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		@media (min-width: $sm) {
+			font-size: 1.6rem;
+			padding: 7px 30px;
+		}
+
+		&:hover {
+			background-color: var(--white-alpha);
+		}
+
+		svg {
+			margin-left: 1rem;
+		}
+	}
+}

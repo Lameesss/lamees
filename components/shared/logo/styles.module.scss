@@ -1,0 +1,52 @@
+@use "../../../styles/variables" as *;
+
+.fullname {
+	transition: opacity 200ms ease-in, color 200ms ease-in-out;
+	font-family: "Outfit", sans-serif;
+	font-weight: 700;
+	font-size: 3rem;
+	letter-spacing: -0.03em;
+	line-height: 1;
+}
+
+.initials {
+	width: 10rem;
+	height: 10rem;
+
+	@media (min-width: $md) {
+		width: 15rem;
+		height: 15rem;
+	}
+
+	@media (min-width: $xl) {
+		width: 20rem;
+		height: 20rem;
+	}
+
+	path {
+		&:nth-child(1) {
+			stroke-dasharray: 300;
+			stroke-dashoffset: 300;
+		}
+		&:nth-child(2) {
+			stroke-dasharray: 400;
+			stroke-dashoffset: 400;
+		}
+	}
+}
+
+@keyframes rotate {
+	0%,
+	100% {
+		transform: rotateY(0deg);
+	}
+	25% {
+		transform: rotateY(90deg);
+	}
+	50% {
+		transform: rotateY(180deg);
+	}
+	75% {
+		transform: rotateY(360deg);
+	}
+}

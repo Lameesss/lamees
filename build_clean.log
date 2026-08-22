@@ -1,0 +1,61 @@
+﻿   Γû▓ Next.js 15.5.12
+
+   Skipping linting
+   Checking validity of types ...
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 3.9s
+   Collecting page data ...
+   Generating static pages (0/39) ...
+   Generating static pages (9/39) 
+   Generating static pages (19/39) 
+   Generating static pages (29/39) 
+ Γ£ô Generating static pages (39/39)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (pages)                                                    Size  First Load JS
+Γöî ╞Æ /                                                         1.47 kB         258 kB
+Γö£   Γöö css/fc52430f5229c304.css                                  478 B
+Γö£   /_app                                                         0 B         257 kB
+Γö£ Γùï /404 (1384 ms)                                            1.14 kB         258 kB
+Γö£   Γöö css/3099cb6613644080.css                                  760 B
+Γö£ ╞Æ /api/mail                                                     0 B         257 kB
+Γö£ ╞Æ /api/recaptcha                                                0 B         257 kB
+Γö£ ΓùÅ /blog (1383 ms)                                           1.37 kB         258 kB
+Γö£   Γöö css/117562823ec79b82.css                                  625 B
+Γö£ ΓùÅ /blog/[slug] (190342 ms)                                    891 B         257 kB
+Γö£   Γö£ /blog/back-to-writing (13260 ms)
+Γö£   Γö£ /blog/ds-and-a (13251 ms)
+Γö£   Γö£ /blog/how-to-cancel-http-request (13249 ms)
+Γö£   Γö£ /blog/horrible-boss (13248 ms)
+Γö£   Γö£ /blog/introduction-to-testing-frontend-apps (13248 ms)
+Γö£   Γö£ /blog/journey-to-portfolio-v3 (13247 ms)
+Γö£   Γö£ /blog/memoization (13246 ms)
+Γö£   Γöö [+13 more paths] (avg 7507 ms)
+Γö£ Γùï /credits (1391 ms)                                        1.72 kB         258 kB
+Γö£   Γöö css/d2aaf303944119f3.css                                  762 B
+Γö£ Γùï /letters (1386 ms)                                        1.08 kB         258 kB
+Γö£   Γöö css/6cea856796febb0b.css                                  215 B
+Γö£ ╞Æ /projects                                                 1.86 kB         258 kB
+Γö£   Γöö css/0ce22c90505412db.css                                  658 B
+Γö£ ΓùÅ /projects/[id] (8137 ms)                                   1.1 kB         258 kB
+Γö£   Γö£ /projects/junk-tyre (1511 ms)
+Γö£   Γö£ /projects/grow-with-harry (1511 ms)
+Γö£   Γö£ /projects/worldcup-cafe (1382 ms)
+Γö£   Γö£ /projects/911myth (1380 ms)
+Γö£   Γö£ /projects/kalari
+Γö£   Γö£ /projects/shabzalio
+Γö£   Γö£ /projects/clay-consulting
+Γö£   Γöö [+5 more paths]
+Γöö Γùï /tech-list (1383 ms)                                        588 B         257 kB
++ First Load JS shared by all                                  272 kB
+  Γö£ chunks/framework-de98b93a850cfc71.js                      59.7 kB
+  Γö£ chunks/main-9adc323435ed4c5d.js                             35 kB
+  Γö£ chunks/pages/_app-ce9611096b356f07.js                      160 kB
+  Γö£ css/6cc88041d8628da5.css                                  15.4 kB
+  Γöö other shared chunks (total)                               1.77 kB
+
+Γùï  (Static)   prerendered as static content
+ΓùÅ  (SSG)      prerendered as static HTML (uses getStaticProps)
+╞Æ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,91 @@
+﻿
+> potfolio-v3@0.1.0 build
+> next build
+
+   Γû▓ Next.js 15.5.12
+
+   Skipping linting
+   Checking validity of types ...
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 7.0s
+   Collecting page data ...
+   Generating static pages (0/39) ...
+   Generating static pages (9/39) 
+   Generating static pages (19/39) 
+   Generating static pages (29/39) 
+ Γ£ô Generating static pages (39/39)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (pages)                                                    Size  First Load JS
+Γöî ╞Æ /                                                         1.47 kB         258 kB
+Γö£   Γöö css/fc52430f5229c304.css                                  478 B
+Γö£   /_app                                                         0 B         257 kB
+Γö£ Γùï /404 (1386 ms)                                            1.14 kB         258 kB
+Γö£   Γöö css/3099cb6613644080.css                                  760 B
+Γö£ ╞Æ /api/mail                                                     0 B         257 kB
+Γö£ ╞Æ /api/recaptcha                                                0 B         257 kB
+Γö£ ΓùÅ /blog (1386 ms)                                           1.37 kB         258 kB
+Γö£   Γöö css/117562823ec79b82.css                                  625 B
+Γö£ ΓùÅ /blog/[slug] (189817 ms)                                    891 B         257 kB
+Γö£   Γö£ /blog/back-to-writing (13063 ms)
+Γö£   Γö£ /blog/ds-and-a (13056 ms)
+Γö£   Γö£ /blog/horrible-boss (13054 ms)
+Γö£   Γö£ /blog/how-to-cancel-http-request (13053 ms)
+Γö£   Γö£ /blog/introduction-to-testing-frontend-apps (13053 ms)
+Γö£   Γö£ /blog/journey-to-portfolio-v3 (13052 ms)
+Γö£   Γö£ /blog/memoization (13052 ms)
+Γö£   Γöö [+13 more paths] (avg 7572 ms)
+Γö£ Γùï /credits (1393 ms)                                        1.72 kB         258 kB
+Γö£   Γöö css/d2aaf303944119f3.css                                  762 B
+Γö£ Γùï /letters (1388 ms)                                        1.08 kB         258 kB
+Γö£   Γöö css/6cea856796febb0b.css                                  215 B
+Γö£ ╞Æ /projects                                                 1.86 kB         258 kB
+Γö£   Γöö css/0ce22c90505412db.css                                  658 B
+Γö£ ΓùÅ /projects/[id] (8073 ms)                                   1.1 kB         258 kB
+Γö£   Γö£ /projects/junk-tyre (1497 ms)
+Γö£   Γö£ /projects/grow-with-harry (1497 ms)
+Γö£   Γö£ /projects/worldcup-cafe (1384 ms)
+Γö£   Γö£ /projects/911myth (1382 ms)
+Γö£   Γö£ /projects/kalari
+Γö£   Γö£ /projects/shabzalio
+Γö£   Γö£ /projects/clay-consulting
+Γö£   Γöö [+5 more paths]
+Γöö Γùï /tech-list (1385 ms)                                        588 B         257 kB
++ First Load JS shared by all                                  272 kB
+  Γö£ chunks/framework-de98b93a850cfc71.js                      59.7 kB
+  Γö£ chunks/main-9adc323435ed4c5d.js                             35 kB
+  Γö£ chunks/pages/_app-ce9611096b356f07.js                      160 kB
+  Γö£ css/6cc88041d8628da5.css                                  15.4 kB
+  Γöö other shared chunks (total)                               1.77 kB
+
+Γùï  (Static)   prerendered as static content
+ΓùÅ  (SSG)      prerendered as static HTML (uses getStaticProps)
+╞Æ  (Dynamic)  server-rendered on demand
+
+
+> potfolio-v3@0.1.0 postbuild
+> next-sitemap
+
+Γ£¿ [next-sitemap] Loading next-sitemap config: file:///D:/Freelance/agency/LA/next-sitemap.config.js
+Γ£à [next-sitemap] Generation completed
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé (index)       Γöé Values Γöé
+Γö£ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö╝ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöñ
+Γöé indexSitemaps Γöé 1      Γöé
+Γöé sitemaps      Γöé 1      Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓö┤ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+-----------------------------------------------------
+ SITEMAP INDICES 
+-----------------------------------------------------
+
+   Γùï https://www.davidobodo.com/sitemap.xml
+
+
+-----------------------------------------------------
+ SITEMAPS 
+-----------------------------------------------------
+
+   Γùï https://www.davidobodo.com/sitemap-0.xml
+
+

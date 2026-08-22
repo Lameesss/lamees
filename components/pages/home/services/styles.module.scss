@@ -1,0 +1,75 @@
+@use "../../../../styles/variables" as *;
+
+.section {
+	padding: 8rem 2rem;
+
+	@media (min-width: $md) {
+		padding: 10rem 4rem;
+	}
+
+	@media (min-width: $lg) {
+		padding: 12rem 6rem;
+	}
+}
+
+.heading {
+	font-size: 1.8rem;
+	font-weight: 500;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	color: var(--ash);
+	margin-bottom: 4rem;
+
+	@media (min-width: $md) {
+		margin-bottom: 5rem;
+	}
+}
+
+.list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.item {
+	border-top: 1px solid rgba(255, 255, 255, 0.08);
+	padding: 2rem 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	&:last-child {
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+}
+
+.name {
+	font-family: "sf-pro-bold", sans-serif;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	color: var(--white);
+	font-size: 2.6rem;
+	line-height: 1.1;
+
+	@media (min-width: $md) {
+		font-size: 3.8rem;
+	}
+
+	@media (min-width: $lg) {
+		font-size: 4.8rem;
+	}
+
+	@media (min-width: $xl) {
+		font-size: 5.6rem;
+	}
+}
+
+.arrow {
+	color: var(--ash);
+	font-size: 2rem;
+	opacity: 0.4;
+
+	@media (min-width: $md) {
+		font-size: 2.4rem;
+	}
+}

@@ -1,0 +1,64 @@
+@use "../../../../../styles/variables" as *;
+
+// ----------------------------------------
+// FORM
+// ----------------------------------------
+
+.title {
+	h4 {
+		position: relative;
+		margin-bottom: 2rem;
+
+		&::before {
+			content: "";
+			position: absolute;
+			width: 3px;
+			height: 3px;
+			background: var(--orange);
+			border-radius: 50%;
+			top: -1px;
+			left: -1rem;
+		}
+	}
+}
+
+.inputWrapper {
+	margin-bottom: 1.5rem;
+
+	textarea,
+	input {
+		width: 100%;
+		padding: 1rem;
+		border: 1px solid var(--border-color);
+		border-radius: 4px;
+		font-family: inherit;
+		font-size: 1rem;
+		transition: border-color 0.3s ease;
+
+		&:focus {
+			outline: none;
+			border-color: var(--orange);
+		}
+	}
+
+	textarea {
+		resize: vertical;
+		min-height: 150px;
+	}
+}
+
+.button {
+	background: var(--orange);
+	color: white;
+	padding: 1rem 2rem;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-family: inherit;
+	font-size: 1rem;
+	transition: background 0.3s ease;
+
+	&:hover {
+		opacity: 0.9;
+	}
+}

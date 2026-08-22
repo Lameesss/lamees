@@ -1,0 +1,25 @@
+@use "../../../../styles/variables" as *;
+.svgContainer {
+	position: absolute;
+	width: 100%;
+	bottom: 5%;
+
+	.svgAnimation {
+		width: 100%;
+		height: 10vw;
+		text {
+			font-family: "sf-pro-bold";
+			font-size: 14vw;
+			display: block;
+			stroke-width: 0px;
+			stroke-dashoffset: -1500;
+			stroke-dashoffset: 0;
+			stroke-dasharray: 2000;
+			stroke-linecap: butt;
+			stroke-linejoin: round;
+			-webkit-user-select: none; /* Safari */
+			-ms-user-select: none; /* IE 10 and IE 11 */
+			user-select: none;
+		}
+	}
+}

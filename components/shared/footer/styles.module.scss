@@ -1,0 +1,225 @@
+@use "../../../styles/variables" as *;
+
+.wrapper {
+	position: relative;
+}
+
+.container {
+	background-color: var(--light-brown);
+	width: 100%;
+	bottom: 0px;
+	z-index: var(--z-index-contact);
+	position: relative;
+
+	@media (min-width: $md) {
+		position: fixed;
+	}
+}
+
+// ----------------------------------------
+// FOOTER INNER
+// ----------------------------------------
+.footerInner {
+	display: flex;
+	flex-direction: column;
+	gap: 3rem;
+	padding: 6rem 2rem;
+
+	@media (min-width: $md) {
+		flex-direction: row;
+		align-items: flex-start;
+		gap: 0;
+		padding: 8rem 4rem;
+	}
+
+	@media (min-width: $lg) {
+		padding: 8rem 6rem;
+	}
+}
+
+// ----------------------------------------
+// BRAND
+// ----------------------------------------
+.brand {
+	display: flex;
+	align-items: center;
+
+	@media (min-width: $md) {
+		flex: 0 0 auto;
+		margin-right: auto; // push everything after brand to the right
+	}
+
+	span {
+		font-family: "Outfit", sans-serif;
+		font-weight: 700;
+		font-size: 3rem;
+		color: var(--black);
+		text-decoration: none;
+		letter-spacing: -0.03em;
+		line-height: 1;
+
+		@media (min-width: $md) {
+			font-size: 3.6rem;
+		}
+	}
+}
+
+// ----------------------------------------
+// NAV GROUP (links + copyright)
+// ----------------------------------------
+.navGroup {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+
+	@media (min-width: $md) {
+		border-left: 1px solid rgba(0, 0, 0, 0.15);
+		padding-left: 4rem;
+		padding-right: 4rem;
+	}
+
+	@media (min-width: $lg) {
+		padding-left: 6rem;
+		padding-right: 8rem;
+	}
+}
+
+.navLinks {
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+
+	span, a {
+		font-family: "Outfit", sans-serif;
+		font-weight: 700;
+		font-size: 1.8rem;
+		color: var(--black);
+		text-decoration: none;
+		line-height: 1.5;
+		position: relative;
+		display: inline-block;
+		width: fit-content;
+		cursor: pointer;
+
+		@media (min-width: $md) {
+			font-size: 2rem;
+		}
+
+		&::after {
+			content: "";
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 0%;
+			height: 2px;
+			background-color: var(--black);
+			transition: width 0.3s ease;
+		}
+
+		&:hover::after {
+			width: 100%;
+		}
+
+		&:focus-visible {
+			outline: 2px dotted var(--black);
+			outline-offset: 2px;
+		}
+	}
+}
+
+.copyright {
+	font-family: "Outfit", sans-serif;
+	font-weight: 700;
+	font-size: 1.6rem;
+	color: var(--black);
+	line-height: 1.5;
+	margin: 0;
+
+	@media (min-width: $md) {
+		font-size: 1.8rem;
+		margin-top: 0.8rem;
+	}
+
+	&::selection {
+		background: var(--black);
+		color: var(--light-brown);
+	}
+}
+
+// ----------------------------------------
+// SOCIAL GROUP
+// ----------------------------------------
+.socialGroup {
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+
+	@media (min-width: $md) {
+		border-left: 1px solid rgba(0, 0, 0, 0.15);
+		padding-left: 4rem;
+	}
+
+	@media (min-width: $lg) {
+		padding-left: 6rem;
+	}
+
+	span, a {
+		font-family: "Outfit", sans-serif;
+		font-weight: 700;
+		font-size: 1.8rem;
+		color: var(--black);
+		text-decoration: none;
+		line-height: 1.5;
+		position: relative;
+		display: inline-block;
+		width: fit-content;
+		cursor: pointer;
+
+		@media (min-width: $md) {
+			font-size: 2rem;
+		}
+
+		&::after {
+			content: "";
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 0%;
+			height: 2px;
+			background-color: var(--black);
+			transition: width 0.3s ease;
+		}
+
+		&:hover::after {
+			width: 100%;
+		}
+
+		&:focus-visible {
+			outline: 2px dotted var(--black);
+			outline-offset: 2px;
+		}
+	}
+}
+
+// ----------------------------------------
+// PLACEHOLDER (for fixed footer spacing)
+// ----------------------------------------
+.placeholderWrapper {
+	display: none;
+	@media (min-width: $md) {
+		display: block;
+	}
+}
+
+// ----------------------------------------
+// BLACK CURTAIN (reveal animation)
+// ----------------------------------------
+.blackCurtain {
+	height: 50vh;
+	background-color: var(--black);
+	position: fixed;
+	bottom: 0px;
+	width: 100%;
+	transform-origin: bottom;
+	z-index: 0;
+}

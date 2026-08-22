@@ -1,0 +1,33 @@
+@use "../../../styles/variables" as *;
+
+.barWrapper {
+	width: 2px;
+	height: 100vh;
+	background-color: var(--black);
+	top: 0px;
+	z-index: 100;
+	position: fixed;
+	right: -2px;
+	opacity: 0;
+	will-change: right, opacity;
+	transition-property: right, opacity;
+	transition-duration: 200ms;
+	transition-timing-function: ease-out;
+	display: none;
+
+	@media (min-width: $md) {
+		display: block;
+	}
+
+	&.show {
+		right: 0px;
+		opacity: 1;
+	}
+
+	.bar {
+		width: 100%;
+		background-color: var(--black);
+		background-color: var(--light-brown);
+		border-radius: 0px 0px 20px 20px;
+	}
+}

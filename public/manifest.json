@@ -1,0 +1,23 @@
+{
+	"theme_color": "#e1dfdd",
+	"background_color": "#000",
+	"display": "standalone",
+	"scope": "/",
+	"start_url": "/",
+	"short_name": "LA Studio",
+	"name": "LA Studio | Digital Design Studio",
+	"description": "We craft digital experiences that blend design, motion, and technology into seamless products.",
+	"icons": [
+		{
+			"src": "/favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml"
+		},
+		{
+			"src": "/favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "maskable"
+		}
+	]
+}

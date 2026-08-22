@@ -1,0 +1,56 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Running TypeScript ...
+npx : ΓÜá Minimum 
+recommended TypeScript 
+version is v5.1.0, older 
+versions can potentially be 
+incompatible with Next.js. 
+Detected: 4.7.3
+At line:1 char:18
++ $env:NO_COLOR=1; npx next 
+build 2>&1 | ForEach-Object 
+{ $_ } | Out-Fi ...
++                  
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (ΓÜá Min  
+  imum rec...Detected: 4.7   
+ .3:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Failed to compile.
+
+./components/pages/blog/cente
+r/index.tsx:1:58
+Type error: Cannot find 
+namespace 'JSX'.
+
+[0m[31m[1m>[22m[39m[90m
+ 1 |[39m [36mexport[39m 
+[36mdefault[39m 
+[36mfunction[39m 
+[33mCenter[39m({ children 
+}[33m:[39m { 
+children[33m:[39m [33mJSX
+[39m[33m.[39m[33mElement[
+39m }) {
+ [90m   |[39m              
+                             
+               
+[31m[1m^[22m[39m
+ [90m 2 |[39m 	
+[36mreturn[39m 
+[33m<[39m[33mp[39m 
+style[33m=[39m{{ 
+textAlign[33m:[39m 
+[32m"center"[39m }}[33m>[
+39m{children}[33m<[39m[33m
+/[39m[33mp[39m[33m>[39m
+[33m;[39m
+ [90m 3 |[39m }
+ [90m 4 |[39m[0m
+Next.js build worker exited 
+with code: 1 and signal: null
